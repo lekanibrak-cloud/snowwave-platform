@@ -80,6 +80,21 @@ The private non-production release recorded **1,851 passed, 0 failed and 10 skip
 
 Logistics is Snowwave’s domain. The same questions arise when an order moves from a sales system to a fulfilment partner. What did the partner accept? Who can correct it? How will an operator know that a retry succeeded? These questions guide how I design business-system integrations, automate workflows and verify cloud solutions.
 
+## Platform and delivery engineering
+
+These cases show how I connect cloud and platform engineering decisions to observable results.
+
+| Engineering question | Case study |
+|---|---|
+| What should an automated release check before a team accepts the result? | [Engineering automation and controlled delivery](docs/case-studies/deployment-runtime-truth.md#engineering-automation-and-controlled-delivery) |
+| What can a read-only Azure IAM assessment establish? | [Azure IAM assessment](docs/case-studies/azure-iam-assessment.md) |
+| How do you qualify native project generation on a clean machine? | [macOS toolchain qualification](docs/case-studies/macos-native-toolchain-qualification.md) |
+| What evidence connects a tested package to a running service? | [Software supply chain and artifact integrity](docs/case-studies/deployment-runtime-truth.md#software-supply-chain-and-artifact-integrity) |
+| Who decides when AI-assisted engineering work is ready to move forward? | [Human-led, AI-assisted engineering](docs/case-studies/human-led-ai-assisted-engineering.md) |
+
+I am interested in Cloud Engineering, Platform Engineering, DevOps, Engineering Automation and Integration Engineering opportunities, including scoped project work on delivery controls, Azure access assessments and build-environment qualification.
+
+
 ## How I work
 
 I use AI assistance to investigate questions, draft changes and review evidence. I set the business objective, decide what behavior is acceptable and retain authority over release decisions. For example, passing the release checks gave me evidence that the expected build was serving. It left the newer pilot’s operational acceptance open.
