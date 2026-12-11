@@ -30,3 +30,13 @@ The two suites from the same release total **1,851 passed of 1,861**. The local 
 | Running build and catalogue | Deployed and verified in non-production. The loaded build matched the release and the catalogue assertions passed. |
 | Newer intake pilot | Implemented and tested. Disabled by default in source. Live configuration and end-to-end operation remain unverified. |
 | Broader workflow changes | Proposed. Operational acceptance remains open. |
+
+## Platform engineering case studies
+
+| Case | Evidence boundary |
+|---|---|
+| [Engineering automation and controlled delivery](../case-studies/deployment-runtime-truth.md#engineering-automation-and-controlled-delivery) | Implemented checks and selected verification on a recorded non-production release. |
+| [Azure IAM assessment](../case-studies/azure-iam-assessment.md) | Scoped read-only observations and review. Effective access and remediation require separate evidence. |
+| [macOS toolchain qualification](../case-studies/macos-native-toolchain-qualification.md) | Matching baseline generation and one accepted corrected generation. Native build and distribution gates are separate. |
+| [Software supply chain and artifact integrity](../case-studies/deployment-runtime-truth.md#software-supply-chain-and-artifact-integrity) | Implemented package checksum control and a separately observed loaded build identity. |
+| [Human-led, AI-assisted engineering](../case-studies/human-led-ai-assisted-engineering.md) | A bounded acceptance decision with unresolved native checks recorded separately. |
